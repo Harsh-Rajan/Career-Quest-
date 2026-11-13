@@ -3,5 +3,5 @@ print('\nHere you can find about all the fields and careers that lie ahead of yo
 print('But we would like to know about you first')
 print('Please enter the following information correctly:-')
 name=input('\nEnter your full name :')
-age=input('\nPls enter your age :')
+age=input('\n Enter your age :')
 stream=input('Which stream have you chosen \n\t1. PCM\n\t2. PCB\n\t3. Commerce\n\t4. Arts\n\th')
