@@ -370,8 +370,720 @@ growth of a private equity professional ''')
  actually pursue this''')
         else:
             print('Kya dikkat hai man')
-    else:
-        print('')
+    elif stream == '1':
+        print('Showing u options related to PCM\n')
+        print('''\t1. Computer Engineer: Computer engineers
+              design, develop and maintain computer
+              hardware and software systems.''')
+        print('''\n\t2. Mechanical Engineer: Mechanical engineers
+              design, develop and maintain machines,
+              engines and mechanical systems.''')
+        print('''\n\t3. Civil Engineer: Civil engineers plan,
+              design and supervise the construction
+              of buildings, bridges, roads and
+              other infrastructure.''')
+        print('''\n\t4. Electrical Engineer: Electrical engineers
+              work with electrical systems, circuits,
+              power generation and electronic devices.''')
+        print('''\n\t5. Data Scientist: Data scientists analyse
+              large amounts of data using mathematics,
+              statistics and programming to identify
+              patterns and solve complex problems.''')
+        print('''\n\t6. Architect: Architects plan and design
+              buildings and other structures while
+              considering functionality, safety
+              and aesthetics.''')
+        print('''\n\t7. Physicist: Physicists investigate the
+              fundamental principles of the universe,
+              matter, energy and natural phenomena
+              through experiments and mathematical models.''')
+
+        a=int(input('\nTo know further about a field select the particular option '))
+
+        if a==1:
+            print('''\nRequired Qualification: B.Tech/B.E. in
+                  Computer Science Engineering or a related
+                  discipline from a recognised institution.
+                  Admission can be through JEE Main,
+                  state-level or university entrance examinations.
+
+Skills required:   Programming, logical reasoning,
+                   problem-solving, mathematics,
+                   analytical thinking and creativity.
+
+Job opportunities: IT companies, software development
+                   firms, multinational corporations,
+                   technology startups, research centres
+                   and government organisations.''')
+
+            b=np.arange(2021,2026)
+            values1=[12,15,19,23,28]
+            values2=[5,8,11,15,20]
+
+            plt.bar(b,values1,color='blue',width=0.25)
+            plt.bar(b+0.25,values2,color='cyan',width=0.25)
+            plt.xlabel('Year')
+            plt.ylabel('Illustrative growth index')
+            plt.title('Computer Engineering Sector Growth')
+            plt.legend(['Industry growth','Technology sector growth'])
+            plt.show()
+
+            c=input('\nWould u like to explore the different branches of Computer Science ')
+
+            if c=='yes':
+                print('''\nMajor branches of Computer Science:
+
+                      1. Artificial Intelligence: Development of
+                         systems that perform tasks requiring
+                         human-like intelligence.
+                      2. Cybersecurity: Protection of computer
+                         systems and networks from digital threats.
+                      3. Software Engineering: Development and
+                         maintenance of software applications.
+                      4. Cloud Computing: Delivery of computing
+                         services over the internet.
+                      5. Data Science: Extraction of useful
+                         information from large datasets.
+                      6. Robotics: Design and development of
+                         automated machines and systems.''')
+            else:
+                print('You should')
+
+        elif a==2:
+            print('''\nRequired Qualification: B.Tech/B.E. in
+                  Mechanical Engineering from a recognised
+                  engineering institution.
+                  Admission can be through JEE Main,
+                  state-level or university entrance examinations.
+
+Skills required:   Mathematics, physics, technical drawing,
+                   analytical thinking, problem-solving,
+                   creativity and design skills.
+
+Job opportunities: Automobile industries, manufacturing
+                   companies, aerospace organisations,
+                   energy companies, research institutions
+                   and engineering consultancies.''')
+
+            d=np.arange(2021,2026)
+            values3=[10,13,16,20,24]
+            values4=[4,6,9,13,17]
+
+            plt.bar(d,values3,color='orange',width=0.25)
+            plt.bar(d+0.25,values4,color='magenta',width=0.25)
+            plt.xlabel('Year')
+            plt.ylabel('Illustrative growth index')
+            plt.title('Mechanical Engineering Sector Growth')
+            plt.legend(['Industry growth','Technology growth'])
+            plt.show()
+
+            e=input('\nWould u like to know about the different specialisations in Mechanical Engineering ')
+
+            if e=='yes':
+                print('''\nMajor specialisations in Mechanical Engineering:
+
+                      1. Automobile Engineering: Design and
+                         development of vehicles.
+                      2. Aerospace Engineering: Study of aircraft
+                         and spacecraft systems.
+                      3. Robotics Engineering: Development of
+                         robotic machines and automated systems.
+                      4. Thermal Engineering: Study of heat,
+                         energy and thermodynamic systems.
+                      5. Manufacturing Engineering: Improvement
+                         of industrial production processes.''')
+            else:
+                print('You should')
+
+        elif a==3:
+            print('''\nRequired Qualification: B.Tech/B.E. in
+                  Civil Engineering from a recognised institution.
+                  Admission can be through JEE Main,
+                  state-level or university entrance examinations.
+
+Skills required:   Mathematics, physics, structural analysis,
+                   problem-solving, technical drawing,
+                   project management and communication.
+
+Job opportunities: Construction companies,
+                   infrastructure development firms,
+                   government departments, urban planning
+                   organisations, consulting firms
+                   and research institutions.''')
+
+            f=np.arange(2021,2026)
+            values5=[11,14,17,21,26]
+            values6=[5,7,10,14,19]
+
+            plt.bar(f,values5,color='green',width=0.25)
+            plt.bar(f+0.25,values6,color='yellow',width=0.25)
+            plt.xlabel('Year')
+            plt.ylabel('Illustrative growth index')
+            plt.title('Civil Engineering Sector Growth')
+            plt.legend(['Infrastructure growth','Construction growth'])
+            plt.show()
+
+            g=input('\nWould u like to explore the different branches of Civil Engineering ')
+
+            if g=='yes':
+                print('''\nMajor branches of Civil Engineering:
+
+                      1. Structural Engineering: Design of
+                         buildings, bridges and structures.
+                      2. Geotechnical Engineering: Study of
+                         soil and foundation systems.
+                      3. Transportation Engineering: Planning
+                         of roads, railways and transport systems.
+                      4. Environmental Engineering: Development
+                         of solutions to environmental problems.
+                      5. Water Resources Engineering: Management
+                         of water resources and hydraulic systems.''')
+            else:
+                print('You should')
+
+        elif a==4:
+            print('''\nRequired Qualification: B.Tech/B.E. in
+                  Electrical or Electronics Engineering
+                  from a recognised institution.
+                  Admission can be through JEE Main,
+                  state-level or university entrance examinations.
+
+Skills required:   Mathematics, physics, circuit analysis,
+                   logical reasoning, problem-solving,
+                   technical knowledge and analytical thinking.
+
+Job opportunities: Power generation companies,
+                   electrical equipment manufacturers,
+                   electronics industries, telecommunications,
+                   renewable energy companies and
+                   government organisations.''')
+
+            h=np.arange(2021,2026)
+            values7=[10,14,18,22,27]
+            values8=[4,7,11,15,20]
+
+            plt.bar(h,values7,color='purple',width=0.25)
+            plt.bar(h+0.25,values8,color='red',width=0.25)
+            plt.xlabel('Year')
+            plt.ylabel('Illustrative growth index')
+            plt.title('Electrical Engineering Sector Growth')
+            plt.legend(['Industry growth','Technology growth'])
+            plt.show()
+
+            i=input('\nWould u like to know about the different branches of Electrical Engineering ')
+
+            if i=='yes':
+                print('''\nMajor branches of Electrical Engineering:
+
+                      1. Power Engineering: Generation and
+                         distribution of electrical energy.
+                      2. Electronics Engineering: Study of
+                         electronic circuits and devices.
+                      3. Control Engineering: Development of
+                         systems that regulate machines.
+                      4. Telecommunications: Study of
+                         communication systems and networks.
+                      5. Renewable Energy Engineering: Development
+                         of solar, wind and other clean energy systems.''')
+            else:
+                print('You should')
+
+        elif a==5:
+            print('''\nRequired Qualification: Bachelor's degree in
+                  Data Science, Statistics, Mathematics,
+                  Computer Science or a related discipline.
+                  A Master's degree can be beneficial
+                  for specialised research positions.
+
+Skills required:   Mathematics, statistics, programming,
+                   Python, data interpretation,
+                   analytical thinking and problem-solving.
+
+Job opportunities: IT companies, financial institutions,
+                   healthcare organisations, research centres,
+                   e-commerce companies and technology firms.''')
+
+            j=np.arange(2021,2026)
+            values9=[12,16,20,25,30]
+            values10=[5,8,12,17,23]
+
+            plt.bar(j,values9,color='cyan',width=0.25)
+            plt.bar(j+0.25,values10,color='orange',width=0.25)
+            plt.xlabel('Year')
+            plt.ylabel('Illustrative growth index')
+            plt.title('Data Science Sector Growth')
+            plt.legend(['Industry growth','Technology growth'])
+            plt.show()
+
+            k=input('\nWould u like to explore the different areas of Data Science ')
+
+            if k=='yes':
+                print('''\nMajor areas of Data Science:
+
+                      1. Machine Learning: Development of systems
+                         that learn patterns from data.
+                      2. Artificial Intelligence: Development of
+                         intelligent computer systems.
+                      3. Data Analytics: Examination of data
+                         to identify useful patterns.
+                      4. Big Data: Processing and analysis of
+                         extremely large datasets.
+                      5. Business Analytics: Use of data to
+                         support business decisions.''')
+            else:
+                print('You should')
+
+        elif a==6:
+            print('''\nRequired Qualification: B.Arch (Bachelor of
+                  Architecture) from a recognised institution.
+                  Admission through the applicable NATA or
+                  JEE Main Paper 2 examination route.
+
+Skills required:   Creativity, spatial reasoning,
+                   mathematical understanding,
+                   technical drawing, visualisation,
+                   communication and problem-solving.
+
+Job opportunities: Architecture firms, urban planning
+                   organisations, construction companies,
+                   interior design firms, government
+                   departments and independent practice.''')
+
+            l=np.arange(2021,2026)
+            values11=[9,12,16,20,25]
+            values12=[4,7,10,14,18]
+
+            plt.bar(l,values11,color='pink',width=0.25)
+            plt.bar(l+0.25,values12,color='blue',width=0.25)
+            plt.xlabel('Year')
+            plt.ylabel('Illustrative growth index')
+            plt.title('Architecture Sector Growth')
+            plt.legend(['Industry growth','Design sector growth'])
+            plt.show()
+
+            m=input('\nWould u like to explore the different specialisations in Architecture ')
+
+            if m=='yes':
+                print('''\nMajor specialisations in Architecture:
+
+                      1. Landscape Architecture: Design of
+                         outdoor spaces and landscapes.
+                      2. Interior Architecture: Planning and
+                         design of interior environments.
+                      3. Urban Design: Planning of cities
+                         and public spaces.
+                      4. Sustainable Architecture: Design of
+                         environmentally responsible buildings.
+                      5. Heritage Conservation: Preservation
+                         and restoration of historic structures.''')
+            else:
+                print('You should')
+
+        elif a==7:
+            print('''\nRequired Qualification: Bachelor's degree
+                  in Physics (B.Sc.) followed by a Master's
+                  degree (M.Sc.) for advanced specialisation.
+                  A PhD is generally required for independent
+                  academic and research careers.
+
+Skills required:   Advanced mathematics, analytical thinking,
+                   experimentation, research,
+                   logical reasoning and problem-solving.
+
+Job opportunities: Research laboratories, universities,
+                   scientific institutions, space research
+                   organisations, defence research organisations
+                   and academic institutions.''')
+
+            n=np.arange(2021,2026)
+            values13=[10,13,17,22,28]
+            values14=[4,7,11,16,22]
+
+            plt.bar(n,values13,color='green',width=0.25)
+            plt.bar(n+0.25,values14,color='yellow',width=0.25)
+            plt.xlabel('Year')
+            plt.ylabel('Illustrative growth index')
+            plt.title('Physics Research Sector Growth')
+            plt.legend(['Research growth','Scientific development'])
+            plt.show()
+
+            o=input('\nWould u like to explore the different branches of Physics ')
+
+            if o=='yes':
+                print('''\nMajor branches of Physics:
+
+                      1. Astrophysics: Study of stars, galaxies
+                         and the universe.
+                      2. Nuclear Physics: Study of atomic nuclei
+                         and nuclear processes.
+                      3. Quantum Physics: Study of matter
+                         and energy at very small scales.
+                      4. Particle Physics: Study of fundamental
+                         particles and their interactions.
+                      5. Theoretical Physics: Development of
+                         mathematical models to explain
+                         physical phenomena.
+                      6. Applied Physics: Application of
+                         physical principles to technology.''')
+            else:
+                print('You should')
+        else:
+            print('Invalid option! Please select a number between 1 and 7.')
+    elif stream == '2':
+        print('Showing u options related to PCB\n')
+        print('''\t1. Doctor (MBBS): Doctors diagnose illnesses,
+              treat patients and help prevent diseases
+              through medical care.''')
+        print('''\n\t2. Dentist (BDS): Dentists diagnose and treat
+              problems related to teeth, gums and oral
+              health.''')
+        print('''\n\t3. Biotechnologist: Biotechnologists use living
+              organisms, cells and biological processes
+              to develop products and technologies
+              useful in medicine, agriculture and industry.''')
+        print('''\n\t4. Microbiologist: Microbiologists study
+              microorganisms such as bacteria, viruses,
+              fungi and algae and their effects on humans
+              and the environment.''')
+        print('''\n\t5. Biochemist: Biochemists study the chemical
+              processes occurring inside living organisms
+              and investigate how molecules such as proteins,
+              enzymes and DNA function.''')
+        print('''\n\t6. Pharmacologist: Pharmacologists study how
+              medicines interact with living systems and
+              investigate their effects, safety and
+              potential applications.''')
+        print('''\n\t7. Geneticist: Geneticists study genes,
+              heredity and variations in living organisms
+              and contribute to research in genetics,
+              medicine and biotechnology.''')
+
+        a=int(input('\nTo know further about a field select the particular option '))
+
+        if a==1:
+            print('''\nRequired Qualification: MBBS degree from
+                  an NMC-recognised medical college.
+                  Admission is through NEET-UG.
+
+Skills required:   Scientific knowledge, critical thinking,
+                   communication, observation,
+                   decision-making and empathy.
+
+Job opportunities: Government and private hospitals,
+                   clinics, medical colleges,
+                   research institutions and
+                   healthcare organisations.''')
+
+            b=np.arange(2021,2026)
+            values1=[1549792,1872343,2087462,2333297,2209318]
+            values2=[870074,993069,1170484,1316275,1236232]
+
+            plt.bar(b,values1,color='g',width=0.40)
+            plt.bar(b+0.40,values2,color='cyan',width=0.40)
+            plt.xlabel('Year')
+            plt.ylabel('Number of candidates')
+            plt.legend(['Students who registered','Students who qualified'],
+                       loc='upper right')
+            plt.title('NEET UG Qualification')
+            plt.show()
+
+            c=input('\nWould u like to know about the different specialisations in medicine ')
+
+            if c=='yes':
+                print('''\nSome popular medical specialisations are:
+
+                      1. Cardiology: Study and treatment of heart diseases.
+                      2. Neurology: Study and treatment of disorders
+                         related to the nervous system.
+                      3. Dermatology: Diagnosis and treatment of
+                         skin-related conditions.
+                      4. Paediatrics: Medical care of infants and children.
+                      5. Oncology: Diagnosis and treatment of cancer.
+                      6. Radiology: Medical imaging and diagnosis.
+                      7. Psychiatry: Diagnosis and treatment of
+                         mental health conditions.''')
+            else:
+                print('You should')
+
+        elif a==2:
+            print('''\nRequired Qualification: Bachelor of Dental Surgery
+                  (BDS) from a recognised dental college.
+                  Admission is through NEET-UG.
+
+Skills required:   Manual dexterity, attention to detail,
+                   communication, scientific knowledge,
+                   patience and problem-solving.
+
+Job opportunities: Government hospitals,
+                   private dental clinics,
+                   dental colleges, research institutions
+                   and independent dental practice.''')
+
+            d=np.arange(2021,2026)
+            values3=[1549792,1872343,2087462,2333297,2209318]
+            values4=[870074,993069,1170484,1316275,1236232]
+
+            plt.bar(d,values3,color='orange',width=0.25)
+            plt.bar(d+0.25,values4,color='magenta',width=0.25)
+            plt.xlabel('Year')
+            plt.ylabel('Number of candidates')
+            plt.title('NEET UG Participation')
+            plt.legend(['Registered candidates','Qualified candidates'],
+                       loc='upper right')
+            plt.show()
+
+            e=input('\nWould u like to know about the different specialisations in dentistry ')
+
+            if e=='yes':
+                print('''\nSome popular dental specialisations are:
+
+                      1. Orthodontics: Correction of irregular teeth
+                         and jaw alignment.
+                      2. Oral Surgery: Surgical treatment of
+                         conditions affecting the mouth and jaw.
+                      3. Periodontics: Study of gums and
+                         supporting structures of teeth.
+                      4. Prosthodontics: Replacement of missing
+                         teeth using artificial dental structures.
+                      5. Paediatric Dentistry: Dental care for children.''')
+            else:
+                print('You should')
+
+        elif a==3:
+            print('''\nRequired Qualification: Bachelor's degree in
+                  Biotechnology, Biological Sciences or a related field.
+                  A Master's degree or PhD is often required for
+                  advanced research positions.
+
+Skills required:   Laboratory techniques, molecular biology,
+                   analytical thinking, research,
+                   problem-solving and scientific observation.
+
+Job opportunities: Biotechnology companies,
+                   pharmaceutical industries,
+                   agricultural research centres,
+                   research laboratories and
+                   genetic engineering organisations.''')
+
+            f=np.arange(2021,2026)
+            values5=[12,15,18,22,26]
+            values6=[5,7,9,12,15]
+
+            plt.bar(f,values5,color='blue',width=0.25)
+            plt.bar(f+0.25,values6,color='yellow',width=0.25)
+            plt.xlabel('Year')
+            plt.ylabel('Illustrative growth index')
+            plt.title('Biotechnology Sector Growth')
+            plt.legend(['Industry growth','Research growth'])
+            plt.show()
+
+            g=input('\nWould u like to explore the different branches of Biotechnology ')
+
+            if g=='yes':
+                print('''\nMajor branches of Biotechnology:
+
+                      1. Medical Biotechnology: Development of
+                         vaccines, medicines and diagnostic tools.
+                      2. Agricultural Biotechnology: Improvement
+                         of crops and agricultural productivity.
+                      3. Industrial Biotechnology: Use of biological
+                         processes in manufacturing.
+                      4. Environmental Biotechnology: Biological
+                         methods to address environmental problems.
+                      5. Genetic Engineering: Modification of
+                         genetic material for useful applications.''')
+            else:
+                print('You should')
+
+        elif a==4:
+            print('''\nRequired Qualification: Bachelor's degree in
+                  Microbiology or Biological Sciences.
+                  A Master's degree is beneficial for
+                  specialised research positions.
+
+Skills required:   Laboratory skills, observation,
+                   research, analytical thinking,
+                   attention to detail and data interpretation.
+
+Job opportunities: Pharmaceutical companies,
+                   food industries, hospitals,
+                   diagnostic laboratories,
+                   environmental agencies and
+                   research institutions.''')
+
+            h=np.arange(2021,2026)
+            values7=[10,13,16,20,24]
+            values8=[4,6,8,11,14]
+
+            plt.bar(h,values7,color='purple',width=0.25)
+            plt.bar(h+0.25,values8,color='green',width=0.25)
+            plt.xlabel('Year')
+            plt.ylabel('Illustrative growth index')
+            plt.title('Microbiology Sector Growth')
+            plt.legend(['Industry growth','Research growth'])
+            plt.show()
+
+            i=input('\nWould u like to know about the applications of Microbiology ')
+
+            if i=='yes':
+                print('''\nApplications of Microbiology:
+
+                      1. Medical Microbiology: Study of
+                         disease-causing microorganisms.
+                      2. Food Microbiology: Study of microbes
+                         involved in food production and spoilage.
+                      3. Industrial Microbiology: Use of microbes
+                         in industrial production.
+                      4. Environmental Microbiology: Study of
+                         microorganisms in ecosystems.
+                      5. Agricultural Microbiology: Study of
+                         microbes that influence soil and crops.''')
+            else:
+                print('You should')
+
+        elif a==5:
+            print('''\nRequired Qualification: Bachelor's degree in
+                  Biochemistry, Chemistry or Biological Sciences.
+                  A Master's degree or PhD is useful for
+                  specialised research careers.
+
+Skills required:   Analytical thinking, laboratory techniques,
+                   knowledge of chemistry and biology,
+                   research and problem-solving.
+
+Job opportunities: Pharmaceutical companies,
+                   hospitals, diagnostic laboratories,
+                   biotechnology industries,
+                   academic institutions and
+                   scientific research centres.''')
+
+            j=np.arange(2021,2026)
+            values9=[11,14,17,21,25]
+            values10=[4,6,9,12,16]
+
+            plt.bar(j,values9,color='cyan',width=0.25)
+            plt.bar(j+0.25,values10,color='red',width=0.25)
+            plt.xlabel('Year')
+            plt.ylabel('Illustrative growth index')
+            plt.title('Biochemistry Sector Growth')
+            plt.legend(['Industry growth','Research growth'])
+            plt.show()
+
+            k=input('\nWould u like to know about the applications of Biochemistry ')
+
+            if k=='yes':
+                print('''\nApplications of Biochemistry:
+
+                      1. Medical Biochemistry: Understanding
+                         diseases through chemical processes.
+                      2. Clinical Biochemistry: Analysis of
+                         blood and other biological samples.
+                      3. Agricultural Biochemistry: Study of
+                         chemical processes in plants and crops.
+                      4. Nutritional Biochemistry: Study of
+                         nutrients and metabolism.
+                      5. Molecular Biology: Study of biological
+                         molecules and their interactions.''')
+            else:
+                print('You should')
+
+        elif a==6:
+            print('''\nRequired Qualification: Bachelor's degree in
+                  Pharmacy (B.Pharm), Pharmaceutical Sciences
+                  or a related life science subject.
+                  Higher studies in Pharmacology are useful
+                  for research-based careers.
+
+Skills required:   Scientific knowledge, laboratory skills,
+                   analytical thinking, research,
+                   attention to detail and data interpretation.
+
+Job opportunities: Pharmaceutical companies,
+                   drug development organisations,
+                   clinical research organisations,
+                   universities and research laboratories.''')
+
+            l=np.arange(2021,2026)
+            values11=[10,13,17,21,25]
+            values12=[4,6,9,13,17]
+
+            plt.bar(l,values11,color='orange',width=0.25)
+            plt.bar(l+0.25,values12,color='pink',width=0.25)
+            plt.xlabel('Year')
+            plt.ylabel('Illustrative growth index')
+            plt.title('Pharmacology Sector Growth')
+            plt.legend(['Industry growth','Research growth'])
+            plt.show()
+
+            m=input('\nWould u like to know about the different areas of Pharmacology ')
+
+            if m=='yes':
+                print('''\nMajor areas of Pharmacology:
+
+                      1. Clinical Pharmacology: Study of medicines
+                         in humans.
+                      2. Neuropharmacology: Study of drug effects
+                         on the nervous system.
+                      3. Toxicology: Study of harmful effects
+                         of chemicals and substances.
+                      4. Molecular Pharmacology: Study of drug
+                         interactions at the molecular level.
+                      5. Pharmacogenomics: Study of how genes
+                         influence responses to medicines.''')
+            else:
+                print('You should')
+
+        elif a==7:
+            print('''\nRequired Qualification: Bachelor's degree in
+                  Genetics, Biotechnology, Biological Sciences
+                  or a related subject.
+                  A Master's degree or PhD is generally required
+                  for advanced research positions.
+
+Skills required:   Molecular biology, analytical thinking,
+                   laboratory techniques, research,
+                   data interpretation and problem-solving.
+
+Job opportunities: Genetic research laboratories,
+                   biotechnology companies,
+                   healthcare research centres,
+                   pharmaceutical industries,
+                   academic institutions and
+                   genomics organisations.''')
+
+            n=np.arange(2021,2026)
+            values13=[9,12,16,21,27]
+            values14=[3,5,8,12,17]
+
+            plt.bar(n,values13,color='green',width=0.25)
+            plt.bar(n+0.25,values14,color='blue',width=0.25)
+            plt.xlabel('Year')
+            plt.ylabel('Illustrative growth index')
+            plt.title('Genetics Sector Growth')
+            plt.legend(['Research growth','Industry growth'])
+            plt.show()
+
+            o=input('\nWould u like to explore the different branches of Genetics ')
+
+            if o=='yes':
+                print('''\nMajor branches of Genetics:
+
+                      1. Human Genetics: Study of inheritance
+                         and genetic variation in humans.
+                      2. Molecular Genetics: Study of genes
+                         at the molecular level.
+                      3. Population Genetics: Study of genetic
+                         variation within populations.
+                      4. Medical Genetics: Study of genetic
+                         disorders and their diagnosis.
+                      5. Cytogenetics: Study of chromosomes
+                         and their structure.''')
+            else:
+                print('You should')
+
+        else:
+            print('Invalid option! Please select a number between 1 and 7.')
+    
 elif choice == '2':
     print('okay')
 else:
