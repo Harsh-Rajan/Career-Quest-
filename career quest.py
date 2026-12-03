@@ -1083,7 +1083,319 @@ Job opportunities: Genetic research laboratories,
 
         else:
             print('Invalid option! Please select a number between 1 and 7.')
-    
+    elif stream == '4':
+        print('Showing u options related to Arts\n')
+
+        print('''\t1. Lawyer: Lawyers provide legal advice,
+              represent clients in courts and help
+              people understand their legal rights.''')
+
+        print('''\n\t2. Psychologist: Psychologists study
+              human behaviour, emotions and mental
+              processes to understand people.''')
+
+        print('''\n\t3. Journalist: Journalists collect,
+              investigate and report news and
+              information through different media.''')
+
+        print('''\n\t4. Civil Servant: Civil servants work
+              in government departments and help
+              implement public policies and schemes.''')
+
+        print('''\n\t5. Graphic Designer: Graphic designers
+              create visual content, illustrations,
+              advertisements and digital designs.''')
+
+        print('''\n\t6. Historian: Historians study past events,
+              historical records, cultures and
+              civilisations to understand history.''')
+
+        print('''\n\t7. Economist: Economists study financial
+              systems, markets, employment and
+              economic policies.''')
+
+        a=int(input('\nTo know further about a field select the particular option '))
+
+        if a==1:
+            print('''\nRequired Qualification: 5-year integrated
+                  BA LLB or BBA LLB degree after Class 12th.
+                  Students can appear for CLAT, AILET
+                  or other applicable entrance examinations.
+
+Skills required:   Communication, logical reasoning,
+                   analytical thinking, research,
+                   confidence and problem-solving.
+
+Job opportunities: Law firms, corporate companies,
+                   courts, legal consultancies,
+                   government organisations
+                   and independent legal practice.''')
+
+            b=np.arange(2021,2026)
+            values1=[5,7,9,12,15]
+            plt.plot(b,values1)
+            plt.title('Illustrative Legal Sector Growth')
+            plt.xlabel('Year')
+            plt.ylabel('Growth Index')
+            plt.xticks(b)
+            plt.show()
+
+            c=input('\nWould u like to explore different branches of Law ')
+
+            if c=='yes':
+                print('''\nMajor branches of Law:
+
+                      1. Corporate Law: Deals with business
+                         companies and corporate regulations.
+                      2. Criminal Law: Deals with criminal
+                         offences and legal proceedings.
+                      3. Constitutional Law: Deals with
+                         constitutional rights and government.
+                      4. Civil Law: Deals with disputes
+                         between individuals and organisations.
+                      5. Intellectual Property Law: Protects
+                         inventions, trademarks and copyrights.''')
+            else:
+                print('You should')
+
+        elif a==2:
+            print('''\nRequired Qualification: Bachelor's degree
+                  in Psychology followed by a Master's degree
+                  for advanced professional opportunities.
+
+Skills required:   Empathy, communication,
+                   observation, research,
+                   patience and analytical thinking.
+
+Job opportunities: Hospitals, schools,
+                   counselling centres,
+                   research institutions,
+                   rehabilitation centres and
+                   corporate organisations.''')
+
+            d=np.arange(2021,2026)
+            values2=[6,8,11,14,18]
+            plt.bar(d,values2,color='purple',width=0.40)
+            plt.title('Illustrative Psychology Sector Growth')
+            plt.xlabel('Year')
+            plt.ylabel('Growth Index')
+            plt.xticks(d)
+            plt.show()
+
+            e=input('\nWould u like to explore different branches of Psychology ')
+
+            if e=='yes':
+                print('''\nMajor branches of Psychology:
+
+                      1. Clinical Psychology: Study of
+                         psychological disorders.
+                      2. Educational Psychology: Study of
+                         learning and educational development.
+                      3. Forensic Psychology: Application of
+                         psychology in the legal system.
+                      4. Counselling Psychology: Helps people
+                         deal with personal and emotional issues.
+                      5. Industrial Psychology: Study of
+                         human behaviour in workplaces.''')
+            else:
+                print('You should')
+
+        elif a==3:
+            print('''\nRequired Qualification: Bachelor's degree
+                  in Journalism, Mass Communication,
+                  English or a related discipline.
+
+Skills required:   Communication, writing,
+                   creativity, research,
+                   observation and confidence.
+
+Job opportunities: News channels, newspapers,
+                   digital media companies,
+                   publishing houses, radio stations
+                   and news agencies.''')
+
+            f=np.arange(2021,2026)
+            values3=[7,9,12,15,19]
+            plt.plot(f,values3)
+            plt.title('Illustrative Media Sector Growth')
+            plt.xlabel('Year')
+            plt.ylabel('Growth Index')
+            plt.xticks(f)
+            plt.show()
+
+            g=input('\nWould u like to explore different types of Journalism ')
+
+            if g=='yes':
+                print('''\nMajor types of Journalism:
+
+                      1. Investigative Journalism.
+                      2. Sports Journalism.
+                      3. Political Journalism.
+                      4. Business Journalism.
+                      5. Digital Journalism.
+                      6. Broadcast Journalism.''')
+            else:
+                print('You should')
+
+        elif a==4:
+            print('''\nRequired Qualification: Graduation in
+                  any recognised discipline.
+                  Students can appear for the UPSC
+                  Civil Services Examination after
+                  completing their graduation.
+
+Skills required:   General knowledge, communication,
+                   logical reasoning, leadership,
+                   decision-making and analytical thinking.
+
+Job opportunities: Indian Administrative Service (IAS),
+                   Indian Police Service (IPS),
+                   Indian Foreign Service (IFS)
+                   and other government services.''')
+
+            h=np.arange(2021,2026)
+            values4=[8,10,12,15,18]
+            plt.bar(h,values4,color='orange',width=0.40)
+            plt.title('Illustrative Civil Services Growth')
+            plt.xlabel('Year')
+            plt.ylabel('Growth Index')
+            plt.xticks(h)
+            plt.show()
+
+            i=input('\nWould u like to know about different Civil Services ')
+
+            if i=='yes':
+                print('''\nMajor Civil Services:
+
+                      1. IAS: Indian Administrative Service.
+                      2. IPS: Indian Police Service.
+                      3. IFS: Indian Foreign Service.
+                      4. IRS: Indian Revenue Service.
+                      5. IAAS: Indian Audit and Accounts Service.''')
+            else:
+                print('You should')
+
+        elif a==5:
+            print('''\nRequired Qualification: Bachelor's degree
+                  or diploma in Graphic Design,
+                  Visual Communication or a related field.
+                  Students can also develop skills through
+                  professional design courses.
+
+Skills required:   Creativity, visualisation,
+                   colour understanding, communication,
+                   imagination and technical skills.
+
+Job opportunities: Advertising agencies,
+                   design studios, media companies,
+                   IT companies, publishing houses
+                   and freelance design projects.''')
+
+            j=np.arange(2021,2026)
+            values5=[7,10,13,17,22]
+            plt.bar(j,values5,color='pink',width=0.40)
+            plt.title('Illustrative Design Sector Growth')
+            plt.xlabel('Year')
+            plt.ylabel('Growth Index')
+            plt.xticks(j)
+            plt.show()
+
+            k=input('\nWould u like to explore different areas of Graphic Design ')
+
+            if k=='yes':
+                print('''\nMajor areas of Graphic Design:
+
+                      1. Logo Design.
+                      2. UI/UX Design.
+                      3. Brand Identity Design.
+                      4. Packaging Design.
+                      5. Advertising Design.
+                      6. Motion Graphics.''')
+            else:
+                print('You should')
+
+        elif a==6:
+            print('''\nRequired Qualification: Bachelor's degree
+                  in History, Archaeology or a related subject.
+                  A Master's degree or PhD can be useful
+                  for research and academic careers.
+
+Skills required:   Research, observation,
+                   analytical thinking,
+                   communication, writing
+                   and historical knowledge.
+
+Job opportunities: Museums, universities,
+                   archaeological departments,
+                   research institutions,
+                   heritage organisations
+                   and historical archives.''')
+
+            l=np.arange(2021,2026)
+            values6=[5,7,9,12,15]
+            plt.plot(l,values6)
+            plt.title('Illustrative Historical Research Growth')
+            plt.xlabel('Year')
+            plt.ylabel('Growth Index')
+            plt.xticks(l)
+            plt.show()
+
+            m=input('\nWould u like to explore different areas of History ')
+
+            if m=='yes':
+                print('''\nMajor areas of History:
+
+                      1. Ancient History.
+                      2. Medieval History.
+                      3. Modern History.
+                      4. Archaeology.
+                      5. Cultural History.
+                      6. Art History.''')
+            else:
+                print('You should')
+
+        elif a==7:
+            print('''\nRequired Qualification: Bachelor's degree
+                  in Economics followed by a Master's degree
+                  for advanced research opportunities.
+
+Skills required:   Mathematics, statistics,
+                   logical reasoning, research,
+                   analytical thinking and problem-solving.
+
+Job opportunities: Banks, financial institutions,
+                   government departments,
+                   research organisations,
+                   economic consultancies
+                   and international organisations.''')
+
+            n=np.arange(2021,2026)
+            values7=[8,11,14,18,23]
+            plt.bar(n,values7,color='cyan',width=0.40)
+            plt.title('Illustrative Economics Sector Growth')
+            plt.xlabel('Year')
+            plt.ylabel('Growth Index')
+            plt.xticks(n)
+            plt.show()
+
+            o=input('\nWould u like to explore different branches of Economics ')
+
+            if o=='yes':
+                print('''\nMajor branches of Economics:
+
+                      1. Microeconomics.
+                      2. Macroeconomics.
+                      3. International Economics.
+                      4. Development Economics.
+                      5. Behavioural Economics.
+                      6. Financial Economics.''')
+            else:
+                print('You should')
+
+        else:
+            print('Invalid option! Please select a number between 1 and 7.')
+    else:
+        print('pls select an option between 1-4')
 elif choice == '2':
     print('okay')
 else:
