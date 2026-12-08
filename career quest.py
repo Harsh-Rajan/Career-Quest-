@@ -12,20 +12,15 @@ stream=input('''Pls select the stream you have chosen :-
         1. PCM
         2. PCB
         3. Commerce
-        4.Arts
+        4. Humanities
         ''')
-print('''Now rate yourself on a scale of 1-10 for the following skills :-''')
-logic=int(input('Logical Thinking  :  '))
-research=int(input('Research and Observation  :  '))
-commute=int(input('Communication  :  '))
-creative=int(input('Creativity  :  '))
-business=int(input('Business Aptitude  :  '))
 choice=input('''Would u want to discover potential career
 options acoording to Your 
         1. Stream 
         OR
         2. Best Skill
         ''')
+greatest=max(logic,research,commute,creative,business)
 if choice == '1':
     print('Okay')
     if stream == '3':
@@ -57,7 +52,7 @@ if choice == '1':
               professionals invest in companies, help improve their 
               performance and aim to generate profits from those
               investments.''')
-        a=int(input('\nTo know further about a field select the particular option '))
+        a=int(input('\nTo know further about a field select the particular option between 1-7'))
         if a==1:
             print('''\nRequired Qualification: Graduation in Actuarial Science,
                   Mathematics, Statistics or Economics,
@@ -72,35 +67,9 @@ Job opportunities: Insurance companies,
                    pension funds,
                    consulting firms, 
                    banks and risk management departments.''')
-            b=np.arange(2021,2026)
-            values1=[2866,3975,5130,7624,11555]
-            values2=[803,1083,1391,3905,4543]
-            plt.bar(b,values1,color='g',width=0.40)
-            plt.bar(b+0.40,values2,color='cyan',width=0.40)
-            plt.xlabel('Year')
-            plt.ylabel('students from IAI')
-            plt.legend(['Students who appeared','Students who qualified'],
-                       loc='upper right')
-            plt.title('Qualification Rate')
-            plt.show()
-            c=input('\nWould u like to see how many students actually landed a job ')
-            if c=='yes':
-                d=np.arange(2021,2026)
-                values3=[1750,1800,1900,2100,2400]
-                values4=[500,525,430,625,700]
-                plt.bar(d,values3,color='purple',width=0.30)
-                plt.bar(d+0.30,values4,color='yellow',width=0.30)
-                plt.xlabel('Year')
-                plt.ylabel('Students in IAI')
-                plt.title('Students who landed a job')
-                plt.legend(['Students who enrolled','Students who got a job'],
-                           loc='upper right')
-                plt.show()
-                print('''\nAlthough it is a very underrated option 
+            print('''\nAlthough it is a very underrated option 
                       but it still produces a higher yield than
                       most mainstream options''')
-            else:
-                print('You should')
         elif a==2:
             print('''\nRequired qualification: Professional CA
                    qualification from ICAI.
@@ -121,46 +90,7 @@ Career outlook:    There is demand for qualified CAs across industries.
                    the biggest challenge. 
                    Good salaries become more accessible with 
                    qualification, experience and specialisation.''')
-            d=np.arange(2021,2026)
-            values5=[210437,219744,240670,162337,292376]
-            values6=[59590,60557,66992,27607,50944]
-            plt.bar(d,values5,color='orange',width=0.25)
-            plt.bar(d+0.25,values6,color='magenta',width=0.25)
-            plt.xlabel('Year')
-            plt.ylabel('No of students')
-            plt.title('Students who cleared C.A.')
-            plt.legend(['Students who appeared','Students who passed'],
-                       loc='upper right')
-            plt.show()
-            e=input('''\nWould u like to how many people
-who cleared the exam are now employed ''')
-            if e=='yes':
-                f=np.arange(2021,2026)
-                values7=[59590,60557,66992,27607,50944]
-                values8=[6000,6050,2750,5700,5900]
-                plt.bar(f,values7,color='orange',width=0.25)
-                plt.bar(f+0.25,values8,color='green',width=0.25)
-                plt.xlabel('Year')
-                plt.ylabel('Graduate Students')
-                plt.title('Students wo end up employed')
-                plt.legend(['Students who Passed','Employed Students'],
-                           loc='upper right')
-                plt.show()
-                f=input('''\nWould u like to know the growth
-of the average salary of a C.A. ''')
-                if f=='yes':
-                    values9=np.arange(2021,2026)
-                    values10=[9.2,12.48,11.17,12.49,13.33]
-                    plt.plot(values9,values10)
-                    plt.title('Salary Growth')
-                    plt.xlabel('Year')
-                    plt.ylabel('Salary in lakhs')
-                    plt.xticks(values9)
-                    plt.show()
-                else:
-                    print('\nYou Should')
-            else:
-                print('\nYou Should')
+          
         elif a==3:
             print('''\nRequired qualification: Bachelor's degree in Finance,
                    Commerce, Economics or Accounting. CFA or other
@@ -172,32 +102,7 @@ Skills required:   Financial knowledge, analytical thinking,
 
 Job opportunities: Banks, investment firms, insurance companies,
                    financial consultancies, multinational 
-                   corporations and stock market
-                   research firms.''')
-            g=np.arange(2021,2026)
-            values10=[18000,21000,24000,28000,32000]
-            values11=[4000,4500,2900,5500,6000]
-            plt.bar(g,values10,color='red',width=0.25)
-            plt.bar(g+0.25,values11,color='green',width=0.25)
-            plt.xlabel('Year')
-            plt.ylabel('No of students')
-            plt.title('Students who Became F.A.')
-            plt.legend(['Students who pursued this career','Students who got jobs'],
-                       loc='upper right')
-            plt.show()
-            h=input('''\nWould u like to know about the trend of
-job opportunities in this field ''')
-            if h=='yes':
-                values12=np.arange(2021,2026)
-                values13=[6250,8000,9275,9000,8234]
-                plt.plot(values12,values13)
-                plt.title('Job Opportunities')
-                plt.xlabel('Year')
-                plt.ylabel('Job opprotunities Created')
-                plt.xticks(values12)
-                plt.show()
-            else:
-                print('\nYou Should')
+                   corporations and stock market''')
             print('''\nFinancial Analyst earn quite well and
 their studies are  also not very difficult......
 but due to high competitom
@@ -215,32 +120,7 @@ Skills required:   Legal knowledge, communication,
            
 Job opportunities: Corporate companies, law firms,
                    consultancy firms, financial institutions,
-                   government organisations and independent
-                   professional practice.''')
-            i=np.arange(2021,2026)
-            values14=[210000,197000,191000,183000,187000]
-            values15=[3120,2485,4198,3567,3709]
-            plt.bar(i,values14,color='cyan',width=0.25)
-            plt.bar(i+0.25,values15,color='pink',width=0.25)
-            plt.xlabel('Year')
-            plt.ylabel('No of students who pursued C.S')
-            plt.title('Students who Became C.S.')
-            plt.legend(['Students who pursued this career','Students who became C.S'],
-                       loc='upper right')
-            plt.show()
-            j=input('''\nWould u like to see the avg salary
-growth yearly ''')
-            if j=='yes':
-              values16=np.arange(2021,2026)
-              values17=[7.5,8.6,6.7,7.1,7.8]
-              plt.plot(values16,values17)
-              plt.title('Salary growth')
-              plt.xlabel('Year')
-              plt.ylabel('INCOME in lakhs')
-              plt.xticks(values16)
-              plt.show()    
-            else:
-                print('\nYou should')
+                   government organisations and independent''')
         elif a==5:
             print('''\nRequired qualification: Bachelor's degree
                    in Commerce, Accounting or Finance.
@@ -256,30 +136,6 @@ Job opportunities: Audit firms,
                    forensic investigation companies, banks,
                    financial consultancies, insurance companies
                    and corporate fraud investigation departments.''')
-            k=np.arange(2021,2025)
-            values18=[39,67,100,47]
-            values19=[28,46,91,45]
-            plt.bar(k,values18,color='blue',width=0.25)
-            plt.bar(k+0.25,values19,color='red',width=0.25)
-            plt.xlabel('Year')
-            plt.ylabel('No of students who pursued Forensic accountant')
-            plt.title('Students who Became F.A.')
-            plt.legend(['Students who pursued this career','Students who became F.A.'],
-                        loc='upper right')
-            plt.show()
-            l=input('''\nWould like to know about the
-income growth of Forensic Accontant ''')
-            if l=='yes':
-                values20=np.arange(2021,2026)
-                values21=[4,6,7,5.2,5.3]
-                plt.plot(values20,values21)
-                plt.title('Salary growth')
-                plt.xlabel('Year')
-                plt.ylabel('INCOME in lakhs')
-                plt.xticks(values20)
-                plt.show()
-            else:
-                print('you should')
             print('''\nIt is a very niche career choice 
 and a very difficult one also.....not many many
 people know about this ''')
@@ -298,17 +154,6 @@ Job opportunities: Investment banks,
                    financial institutions, securities firms,
                    corporate finance departments and mergers
                    and acquisitions advisory firms.''')
-            m=np.arange(2021,2026)
-            values22=[14000,16000,17000,14000,18000]
-            values23=[150,170,110,160,120]
-            plt.bar(m,values22,color='blue',width=0.25)
-            plt.bar(m+0.25,values23,color='yellow',width=0.25)
-            plt.xlabel('Year')
-            plt.ylabel('No of students who pursued Investment Bankeing')
-            plt.title('Students who Became I.B.')
-            plt.legend(['Students who pursued this career','Students who became I.B.'],
-                         loc='upper right')
-            plt.show()
             print('''\nThis is a highly competetive field and 
 no amount of data about salaries and
 job opportunities are available........its is
@@ -334,35 +179,6 @@ Important:         This is generally not an
             n=input('''\n\nwould You like to see how
 many people migrate from different sectors 
 to this field ''')
-            if n=='yes':
-                o=np.arange(2021,2026)
-                values24=[7,5,8,11,9]
-                values25=[30,26,40,52,31]
-                values26=[12,19,21,11,8]
-                plt.bar(o,values24,color='cyan',width=0.25)
-                plt.bar(o+0.25,values25,color='green',width=0.25)
-                plt.bar(o+0.50,values26,color='pink',width=0.25)
-                plt.xlabel('year')
-                plt.ylabel('People')
-                plt.title('People migratung from Dfferent Sectors')
-                plt.legend(['Migrating C.A.s','Migrating Investment BAnkers',
-                            'Migrating Managment counsltants'])
-                plt.show()
-            else:
-                print('\nYou should')
-            p=input('''\nWould u like to see the salary
-growth of a private equity professional ''') 
-            if p=='yes':
-                values27=np.arange(2021,2026)
-                values28=[25,29,22,40,35]
-                plt.plot(values27,values28)
-                plt.title('income growth')
-                plt.xlabel('Year')
-                plt.ylabel('LPA')
-                plt.xticks(values27)
-                plt.show()
-            else:
-                print('\nYou should')
             print('''\nOnly experienced worker of other
  sector migrate here after gaining alot of experience
  in their repective field , competitive atmosphere 
@@ -416,18 +232,6 @@ Job opportunities: IT companies, software development
                    technology startups, research centres
                    and government organisations.''')
 
-            b=np.arange(2021,2026)
-            values1=[12,15,19,23,28]
-            values2=[5,8,11,15,20]
-
-            plt.bar(b,values1,color='blue',width=0.25)
-            plt.bar(b+0.25,values2,color='cyan',width=0.25)
-            plt.xlabel('Year')
-            plt.ylabel('Illustrative growth index')
-            plt.title('Computer Engineering Sector Growth')
-            plt.legend(['Industry growth','Technology sector growth'])
-            plt.show()
-
             c=input('\nWould u like to explore the different branches of Computer Science ')
 
             if c=='yes':
@@ -465,18 +269,6 @@ Job opportunities: Automobile industries, manufacturing
                    energy companies, research institutions
                    and engineering consultancies.''')
 
-            d=np.arange(2021,2026)
-            values3=[10,13,16,20,24]
-            values4=[4,6,9,13,17]
-
-            plt.bar(d,values3,color='orange',width=0.25)
-            plt.bar(d+0.25,values4,color='magenta',width=0.25)
-            plt.xlabel('Year')
-            plt.ylabel('Illustrative growth index')
-            plt.title('Mechanical Engineering Sector Growth')
-            plt.legend(['Industry growth','Technology growth'])
-            plt.show()
-
             e=input('\nWould u like to know about the different specialisations in Mechanical Engineering ')
 
             if e=='yes':
@@ -510,18 +302,6 @@ Job opportunities: Construction companies,
                    government departments, urban planning
                    organisations, consulting firms
                    and research institutions.''')
-
-            f=np.arange(2021,2026)
-            values5=[11,14,17,21,26]
-            values6=[5,7,10,14,19]
-
-            plt.bar(f,values5,color='green',width=0.25)
-            plt.bar(f+0.25,values6,color='yellow',width=0.25)
-            plt.xlabel('Year')
-            plt.ylabel('Illustrative growth index')
-            plt.title('Civil Engineering Sector Growth')
-            plt.legend(['Infrastructure growth','Construction growth'])
-            plt.show()
 
             g=input('\nWould u like to explore the different branches of Civil Engineering ')
 
@@ -558,18 +338,6 @@ Job opportunities: Power generation companies,
                    renewable energy companies and
                    government organisations.''')
 
-            h=np.arange(2021,2026)
-            values7=[10,14,18,22,27]
-            values8=[4,7,11,15,20]
-
-            plt.bar(h,values7,color='purple',width=0.25)
-            plt.bar(h+0.25,values8,color='red',width=0.25)
-            plt.xlabel('Year')
-            plt.ylabel('Illustrative growth index')
-            plt.title('Electrical Engineering Sector Growth')
-            plt.legend(['Industry growth','Technology growth'])
-            plt.show()
-
             i=input('\nWould u like to know about the different branches of Electrical Engineering ')
 
             if i=='yes':
@@ -602,18 +370,6 @@ Skills required:   Mathematics, statistics, programming,
 Job opportunities: IT companies, financial institutions,
                    healthcare organisations, research centres,
                    e-commerce companies and technology firms.''')
-
-            j=np.arange(2021,2026)
-            values9=[12,16,20,25,30]
-            values10=[5,8,12,17,23]
-
-            plt.bar(j,values9,color='cyan',width=0.25)
-            plt.bar(j+0.25,values10,color='orange',width=0.25)
-            plt.xlabel('Year')
-            plt.ylabel('Illustrative growth index')
-            plt.title('Data Science Sector Growth')
-            plt.legend(['Industry growth','Technology growth'])
-            plt.show()
 
             k=input('\nWould u like to explore the different areas of Data Science ')
 
@@ -649,18 +405,6 @@ Job opportunities: Architecture firms, urban planning
                    interior design firms, government
                    departments and independent practice.''')
 
-            l=np.arange(2021,2026)
-            values11=[9,12,16,20,25]
-            values12=[4,7,10,14,18]
-
-            plt.bar(l,values11,color='pink',width=0.25)
-            plt.bar(l+0.25,values12,color='blue',width=0.25)
-            plt.xlabel('Year')
-            plt.ylabel('Illustrative growth index')
-            plt.title('Architecture Sector Growth')
-            plt.legend(['Industry growth','Design sector growth'])
-            plt.show()
-
             m=input('\nWould u like to explore the different specialisations in Architecture ')
 
             if m=='yes':
@@ -694,18 +438,6 @@ Job opportunities: Research laboratories, universities,
                    scientific institutions, space research
                    organisations, defence research organisations
                    and academic institutions.''')
-
-            n=np.arange(2021,2026)
-            values13=[10,13,17,22,28]
-            values14=[4,7,11,16,22]
-
-            plt.bar(n,values13,color='green',width=0.25)
-            plt.bar(n+0.25,values14,color='yellow',width=0.25)
-            plt.xlabel('Year')
-            plt.ylabel('Illustrative growth index')
-            plt.title('Physics Research Sector Growth')
-            plt.legend(['Research growth','Scientific development'])
-            plt.show()
 
             o=input('\nWould u like to explore the different branches of Physics ')
 
@@ -772,21 +504,8 @@ Skills required:   Scientific knowledge, critical thinking,
 Job opportunities: Government and private hospitals,
                    clinics, medical colleges,
                    research institutions and
-                   healthcare organisations.''')
-
-            b=np.arange(2021,2026)
-            values1=[1549792,1872343,2087462,2333297,2209318]
-            values2=[870074,993069,1170484,1316275,1236232]
-
-            plt.bar(b,values1,color='g',width=0.40)
-            plt.bar(b+0.40,values2,color='cyan',width=0.40)
-            plt.xlabel('Year')
-            plt.ylabel('Number of candidates')
-            plt.legend(['Students who registered','Students who qualified'],
-                       loc='upper right')
-            plt.title('NEET UG Qualification')
-            plt.show()
-
+healthcare organisations.''')
+                   
             c=input('\nWould u like to know about the different specialisations in medicine ')
 
             if c=='yes':
@@ -818,19 +537,6 @@ Job opportunities: Government hospitals,
                    private dental clinics,
                    dental colleges, research institutions
                    and independent dental practice.''')
-
-            d=np.arange(2021,2026)
-            values3=[1549792,1872343,2087462,2333297,2209318]
-            values4=[870074,993069,1170484,1316275,1236232]
-
-            plt.bar(d,values3,color='orange',width=0.25)
-            plt.bar(d+0.25,values4,color='magenta',width=0.25)
-            plt.xlabel('Year')
-            plt.ylabel('Number of candidates')
-            plt.title('NEET UG Participation')
-            plt.legend(['Registered candidates','Qualified candidates'],
-                       loc='upper right')
-            plt.show()
 
             e=input('\nWould u like to know about the different specialisations in dentistry ')
 
@@ -864,18 +570,6 @@ Job opportunities: Biotechnology companies,
                    agricultural research centres,
                    research laboratories and
                    genetic engineering organisations.''')
-
-            f=np.arange(2021,2026)
-            values5=[12,15,18,22,26]
-            values6=[5,7,9,12,15]
-
-            plt.bar(f,values5,color='blue',width=0.25)
-            plt.bar(f+0.25,values6,color='yellow',width=0.25)
-            plt.xlabel('Year')
-            plt.ylabel('Illustrative growth index')
-            plt.title('Biotechnology Sector Growth')
-            plt.legend(['Industry growth','Research growth'])
-            plt.show()
 
             g=input('\nWould u like to explore the different branches of Biotechnology ')
 
@@ -911,17 +605,6 @@ Job opportunities: Pharmaceutical companies,
                    environmental agencies and
                    research institutions.''')
 
-            h=np.arange(2021,2026)
-            values7=[10,13,16,20,24]
-            values8=[4,6,8,11,14]
-
-            plt.bar(h,values7,color='purple',width=0.25)
-            plt.bar(h+0.25,values8,color='green',width=0.25)
-            plt.xlabel('Year')
-            plt.ylabel('Illustrative growth index')
-            plt.title('Microbiology Sector Growth')
-            plt.legend(['Industry growth','Research growth'])
-            plt.show()
 
             i=input('\nWould u like to know about the applications of Microbiology ')
 
@@ -957,18 +640,7 @@ Job opportunities: Pharmaceutical companies,
                    academic institutions and
                    scientific research centres.''')
 
-            j=np.arange(2021,2026)
-            values9=[11,14,17,21,25]
-            values10=[4,6,9,12,16]
-
-            plt.bar(j,values9,color='cyan',width=0.25)
-            plt.bar(j+0.25,values10,color='red',width=0.25)
-            plt.xlabel('Year')
-            plt.ylabel('Illustrative growth index')
-            plt.title('Biochemistry Sector Growth')
-            plt.legend(['Industry growth','Research growth'])
-            plt.show()
-
+        
             k=input('\nWould u like to know about the applications of Biochemistry ')
 
             if k=='yes':
@@ -1002,18 +674,6 @@ Job opportunities: Pharmaceutical companies,
                    drug development organisations,
                    clinical research organisations,
                    universities and research laboratories.''')
-
-            l=np.arange(2021,2026)
-            values11=[10,13,17,21,25]
-            values12=[4,6,9,13,17]
-
-            plt.bar(l,values11,color='orange',width=0.25)
-            plt.bar(l+0.25,values12,color='pink',width=0.25)
-            plt.xlabel('Year')
-            plt.ylabel('Illustrative growth index')
-            plt.title('Pharmacology Sector Growth')
-            plt.legend(['Industry growth','Research growth'])
-            plt.show()
 
             m=input('\nWould u like to know about the different areas of Pharmacology ')
 
@@ -1050,18 +710,6 @@ Job opportunities: Genetic research laboratories,
                    pharmaceutical industries,
                    academic institutions and
                    genomics organisations.''')
-
-            n=np.arange(2021,2026)
-            values13=[9,12,16,21,27]
-            values14=[3,5,8,12,17]
-
-            plt.bar(n,values13,color='green',width=0.25)
-            plt.bar(n+0.25,values14,color='blue',width=0.25)
-            plt.xlabel('Year')
-            plt.ylabel('Illustrative growth index')
-            plt.title('Genetics Sector Growth')
-            plt.legend(['Research growth','Industry growth'])
-            plt.show()
 
             o=input('\nWould u like to explore the different branches of Genetics ')
 
@@ -1131,15 +779,6 @@ Job opportunities: Law firms, corporate companies,
                    government organisations
                    and independent legal practice.''')
 
-            b=np.arange(2021,2026)
-            values1=[5,7,9,12,15]
-            plt.plot(b,values1)
-            plt.title('Illustrative Legal Sector Growth')
-            plt.xlabel('Year')
-            plt.ylabel('Growth Index')
-            plt.xticks(b)
-            plt.show()
-
             c=input('\nWould u like to explore different branches of Law ')
 
             if c=='yes':
@@ -1173,15 +812,6 @@ Job opportunities: Hospitals, schools,
                    rehabilitation centres and
                    corporate organisations.''')
 
-            d=np.arange(2021,2026)
-            values2=[6,8,11,14,18]
-            plt.bar(d,values2,color='purple',width=0.40)
-            plt.title('Illustrative Psychology Sector Growth')
-            plt.xlabel('Year')
-            plt.ylabel('Growth Index')
-            plt.xticks(d)
-            plt.show()
-
             e=input('\nWould u like to explore different branches of Psychology ')
 
             if e=='yes':
@@ -1214,15 +844,6 @@ Job opportunities: News channels, newspapers,
                    publishing houses, radio stations
                    and news agencies.''')
 
-            f=np.arange(2021,2026)
-            values3=[7,9,12,15,19]
-            plt.plot(f,values3)
-            plt.title('Illustrative Media Sector Growth')
-            plt.xlabel('Year')
-            plt.ylabel('Growth Index')
-            plt.xticks(f)
-            plt.show()
-
             g=input('\nWould u like to explore different types of Journalism ')
 
             if g=='yes':
@@ -1253,15 +874,6 @@ Job opportunities: Indian Administrative Service (IAS),
                    Indian Foreign Service (IFS)
                    and other government services.''')
 
-            h=np.arange(2021,2026)
-            values4=[8,10,12,15,18]
-            plt.bar(h,values4,color='orange',width=0.40)
-            plt.title('Illustrative Civil Services Growth')
-            plt.xlabel('Year')
-            plt.ylabel('Growth Index')
-            plt.xticks(h)
-            plt.show()
-
             i=input('\nWould u like to know about different Civil Services ')
 
             if i=='yes':
@@ -1291,14 +903,6 @@ Job opportunities: Advertising agencies,
                    IT companies, publishing houses
                    and freelance design projects.''')
 
-            j=np.arange(2021,2026)
-            values5=[7,10,13,17,22]
-            plt.bar(j,values5,color='pink',width=0.40)
-            plt.title('Illustrative Design Sector Growth')
-            plt.xlabel('Year')
-            plt.ylabel('Growth Index')
-            plt.xticks(j)
-            plt.show()
 
             k=input('\nWould u like to explore different areas of Graphic Design ')
 
@@ -1331,15 +935,6 @@ Job opportunities: Museums, universities,
                    heritage organisations
                    and historical archives.''')
 
-            l=np.arange(2021,2026)
-            values6=[5,7,9,12,15]
-            plt.plot(l,values6)
-            plt.title('Illustrative Historical Research Growth')
-            plt.xlabel('Year')
-            plt.ylabel('Growth Index')
-            plt.xticks(l)
-            plt.show()
-
             m=input('\nWould u like to explore different areas of History ')
 
             if m=='yes':
@@ -1369,14 +964,6 @@ Job opportunities: Banks, financial institutions,
                    economic consultancies
                    and international organisations.''')
 
-            n=np.arange(2021,2026)
-            values7=[8,11,14,18,23]
-            plt.bar(n,values7,color='cyan',width=0.40)
-            plt.title('Illustrative Economics Sector Growth')
-            plt.xlabel('Year')
-            plt.ylabel('Growth Index')
-            plt.xticks(n)
-            plt.show()
 
             o=input('\nWould u like to explore different branches of Economics ')
 
@@ -1397,6 +984,11 @@ Job opportunities: Banks, financial institutions,
     else:
         print('pls select an option between 1-4')
 elif choice == '2':
-    print('okay')
+   print(''''Among these, choose ur best skills:
+         1.Logical reasoning
+         2.Research and Observation
+         3.Creatvity
+         4.Communication
+         5.Business Aptitude''')
 else:
     print('Are U Dumb')
