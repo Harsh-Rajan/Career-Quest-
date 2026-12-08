@@ -20,7 +20,6 @@ options acoording to Your
         OR
         2. Best Skill
         ''')
-greatest=max(logic,research,commute,creative,business)
 if choice == '1':
     print('Okay')
     if stream == '3':
@@ -984,11 +983,409 @@ Job opportunities: Banks, financial institutions,
     else:
         print('pls select an option between 1-4')
 elif choice == '2':
-   print(''''Among these, choose ur best skills:
-         1.Logical reasoning
-         2.Research and Observation
-         3.Creatvity
-         4.Communication
-         5.Business Aptitude''')
+   p=int(input(''''Among these, choose ur best skills:
+1.Logical reasoning
+
+2.Research and Observation
+
+3.Creatvity
+
+4.Communication
+
+5.Business Aptitude 
+
+    '''))
+   if choice == '1':
+           print("As your imply that your logical reasoning skill are good. "
+                 "So, I would like to suggest you to indulge a career that utilizes your this potential excellently, which are as follows:-")
+           print('''\t1. Data Science  and data analytics : Collecting, analysing and interpreting large amounts of data to identify patterns,
+                 solve problems, predict trends and support better decision-making.''')
+           print('''\n\t2.Management Consulting : Helping businesses and organisations identify problems,
+                 improve their performance, make strategic decisions and develop effective solutions to complex challenges. ''')
+           print('''\n\t3.Economics and Policy Research : Studying economic problems, market behaviour, government policies 
+                 and social issues to understand their impact and develop effective solutions.''')
+           print('''\n\t4.Financial Analysis and Investment Research : Studying companies, financial markets
+                 and investment opportunities to evaluate financial performance, understand risks and support investment decisions.''')
+           print('''\n\t5.Law and Legal Research : Studying laws, interpreting legal provisions, analysing disputes and evidence,
+                 and helping individuals or organisations understand and resolve legal issues.''')
+           s=int(input('\nTo know further about a field select the particular option from 1 to 5 '))
+           if s==1:
+               print('''\nRole of logical reasoning: Identifying patterns, connecting information,
+                     testing assumptions and drawing meaningful conclusions from complex datasets. 
+                     \nCareer opportunities: Data Analyst, Data Scientist, Business Intelligence Analyst, 
+                     Data Engineer and Machine Learning Specialist.
+                     \nStream requirement: Not universally restricted to one stream, but Mathematics is highly beneficial,
+                     and many technical undergraduate programmes require Mathematics in Class 12.''')
+           elif s==2:
+               print('''\nRole of logical reasoning: Analysing situations, identifying the root cause of problems, comparing alternatives, 
+                     evaluating risks and developing practical strategies. 
+                     \nCareer opportunities: Management Consultant, Strategy Consultant, Business Analyst, Operations Consultant and Corporate Strategy Analyst.
+                     \nStream requirement: No specific stream is universally mandatory. Students from Science, Commerce and Humanities can enter this field.''')
+           elif s==3:
+               print('''\nRole of logical reasoning:Analysing economic situations, interpreting data, evaluating policies 
+                     and predicting the possible consequences of decisions.
+                     \nCareer opportunities: Economic Researcher, Policy Analyst, Economist, Public Policy Consultant and Research Associate.
+                     \nStream requirement:Not universally restricted to one stream, although Mathematics is required or strongly preferred for many quantitative economics programmes.''')
+           elif s==4:
+             print('''\nRole of logical reasoning:Comparing financial information, identifying trends, evaluating risks and rewards, and making evidence-based financial decisions.
+                   \nCareer opportunities: Financial Analyst, Investment Research Analyst, Equity Research Analyst, Portfolio Analyst and Risk Analyst.
+                   \nStream requirement:Multiple streams can lead to this field. Commerce is advantageous, but Mathematics and analytical skills are particularly useful.''')   
+           elif s==5:
+             print('''\nRole of logical reasoning:Examining arguments, identifying contradictions, interpreting evidence, evaluating different perspectives and constructing logically sound conclusions.
+              \nCareer opportunities: Lawyer, Legal Researcher, Corporate Legal Advisor, Judicial Services Officer and Legal Consultant.
+              \nStream requirement:Open to students from Science, Commerce and Humanities. No particular Class 12 stream is universally required for the five-year integrated law route.''')
+           else:
+               print('Invalid option! Please select a number between 1 and 5.')
+   elif p==2:
+
+     print("As your responses indicate that you have good research and observation skills, "
+           "I would like to suggest careers that involve investigating, analysing "
+           "and interpreting information across different fields, which are as follows:-")
+
+     print('''
+
+     1. Scientific Research: Conducting experiments, studying natural phenomena,
+     analysing scientific information and developing new knowledge.
+
+     2. Economic and Policy Research: Studying economic conditions, government
+     policies, social issues and their impact on society.
+
+     3. Business and Market Research: Analysing consumer behaviour, market trends,
+     business performance and industry developments to support decision-making.
+
+     4. Historical and Archaeological Research: Investigating historical events,
+     studying ancient civilisations, examining archaeological evidence and
+     understanding the development of human societies.
+
+     5. Social Science and Behavioural Research: Studying human behaviour,
+     social relationships, cultural patterns and psychological processes.
+     ''')
+
+     s = int(input(
+         '\nTo know further about a field, select the particular option from 1 to 5: '))
+
+     if s == 1:
+         print('''
+         SCIENTIFIC RESEARCH
+
+         Role of research:
+         Investigating scientific questions, conducting experiments,
+         observing phenomena, analysing results and developing new theories
+         or discoveries.
+
+         Career opportunities:
+         Research Scientist, Biotechnologist, Microbiologist,
+         Physicist, Chemist, Geneticist and Biomedical Researcher.
+
+         Suitable streams:
+         PCB: Biotechnology, microbiology, genetics and biomedical research.
+         PCM: Physics, chemistry, mathematics and space research.
+         PCMB: A combination of biological and physical sciences.
+
+         Educational pathways:
+         BSc, BS, Integrated MSc or other relevant undergraduate programmes,
+         followed by postgraduate study and research qualifications.
+         ''')
+
+     elif s == 2:
+         print('''
+         ECONOMIC AND POLICY RESEARCH
+
+         Role of research:
+         Studying economic conditions, analysing government policies,
+         examining social problems and evaluating their consequences.
+
+         Career opportunities:
+         Economic Researcher, Policy Analyst, Economist,
+         Public Policy Researcher and Development Research Associate.
+
+         Suitable streams:
+         Commerce: Economics, finance and business-related research.
+         Humanities: Political science, sociology and public policy research.
+         Science: Can also enter through suitable undergraduate programmes.
+
+         Educational pathways:
+         BA/BSc Economics, Political Science, Sociology or related degrees,
+         followed by postgraduate specialisation.
+
+         Note: Mathematics is required or strongly preferred by many
+         quantitative economics programmes.
+         ''')
+
+     elif s == 3:
+         print('''
+         BUSINESS AND MARKET RESEARCH
+
+         Role of research:
+         Investigating consumer preferences, analysing market trends,
+         studying competitors and interpreting business data.
+
+         Career opportunities:
+         Market Research Analyst, Business Research Analyst,
+         Consumer Behaviour Researcher, Financial Research Analyst
+         and Business Intelligence Analyst.
+
+         Suitable streams:
+         Commerce: Business, finance and market research.
+         Humanities: Consumer behaviour and social research.
+         Science: Data-oriented and analytical research pathways.
+
+         Educational pathways:
+         BBA, BCom, Economics or relevant undergraduate programmes,
+         followed by specialisation in market research or analytics.
+         ''')
+
+     elif s == 4:
+         print('''
+         HISTORICAL AND ARCHAEOLOGICAL RESEARCH
+
+         Role of research:
+         Investigating historical events, examining ancient records,
+         studying archaeological remains and interpreting evidence
+         to understand past societies.
+
+         Career opportunities:
+         Historian, Archaeologist, Epigraphist, Archivist,
+         Museum Researcher and Heritage Researcher.
+
+         Suitable streams:
+         Humanities: History, archaeology and heritage studies.
+         Science: Scientific archaeology, conservation and material analysis.
+         Commerce: Historical economic and trade research.
+
+         Educational pathways:
+         BA History, Archaeology or related degrees,
+         followed by postgraduate specialisation.
+         ''')
+
+     elif s == 5:
+         print('''
+         SOCIAL SCIENCE AND BEHAVIOURAL RESEARCH
+
+         Role of research:
+         Studying human behaviour, social institutions, cultural patterns,
+         public opinion and psychological processes through systematic
+         observation and research.
+
+         Career opportunities:
+         Social Researcher, Sociologist, Psychologist,
+         Behavioural Researcher, Anthropological Researcher
+         and Research Associate.
+
+         Suitable streams:
+         Humanities: Sociology, psychology and anthropology.
+         Science: Psychology, neuroscience and behavioural science.
+         Commerce: Consumer behaviour and organisational research.
+
+         Educational pathways:
+         BA/BSc Psychology, Sociology, Anthropology or related degrees,
+         followed by postgraduate specialisation where required.
+         ''')
+   elif p == 3:
+    print("As your responses indicate that your communication skills are good. "
+          "So, I would like to suggest careers that utilise your ability to "
+          "express ideas, interact with people, convey information and build "
+          "strong professional relationships, which are as follows:-")
+
+    print('''\t1. Journalism and Mass Communication: Gathering information,
+          reporting news, conducting interviews and communicating important
+          information through newspapers, television and digital media.''')
+
+    print('''\n\t2. Public Relations and Corporate Communication: Managing communication
+          between organisations and the public, building a positive image
+          and maintaining professional relationships.''')
+
+    print('''\n\t3. Teaching and Education: Explaining concepts, sharing knowledge,
+          interacting with students and developing effective learning
+          experiences through clear communication.''')
+
+    print('''\n\t4. Marketing and Sales: Promoting products and services, interacting
+          with customers, presenting ideas and convincing people through
+          effective verbal and written communication.''')
+
+    print('''\n\t5. Law and Civil Services: Presenting arguments, communicating
+          with people, interpreting information, participating in discussions
+          and representing individuals or public interests.''')
+
+    s = int(input('\nTo know further about a field select the particular option from 1 to 5 '))
+
+    if s == 1:
+        # Journalism details
+        print("Journalism and Mass Communication details")
+
+    elif s == 2:
+        # Public Relations details
+        print("Public Relations and Corporate Communication details")
+
+    elif s == 3:
+        # Teaching details
+        print("Teaching and Education details")
+
+    elif s == 4:
+        # Marketing details
+        print("Marketing and Sales details")
+
+    elif s == 5:
+        # Law details
+        print("Law and Civil Services details")
+
+    else:
+        print('Invalid option! Please select a number between 1 and 5.')
+   elif p==4:
+
+    print("As your responses indicate that your creative skills are good. "
+          "So, I would like to suggest careers that utilise your imagination, "
+          "innovation and ability to develop original ideas, which are as follows:-")
+
+    print('''\t1. Graphic and Communication Design: Creating visual concepts, illustrations,
+          logos, advertisements and digital designs to communicate ideas effectively.''')
+
+    print('''\n\t2. Architecture and Interior Design: Designing buildings, planning spaces,
+          developing innovative structures and creating functional and attractive environments.''')
+
+    print('''\n\t3. Media and Content Creation: Developing original content, storytelling,
+          filmmaking, photography and producing engaging digital media.''')
+
+    print('''\n\t4. Product and Industrial Design: Developing innovative product ideas,
+          improving existing products and creating practical and user-friendly designs.''')
+
+    print('''\n\t5. Creative Writing and Performing Arts: Expressing imagination through writing,
+          storytelling, theatre, music, acting and other forms of artistic expression.''')
+
+    s=int(input('\nTo know further about a field select the particular option from 1 to 5 '))
+
+    if s==1:
+        print('''\nRole of creativity: Developing original visual concepts, combining colours,
+              typography and illustrations, and creating attractive designs to communicate messages.
+
+              \nCareer opportunities: Graphic Designer, UI/UX Designer, Illustrator,
+              Brand Designer and Visual Communication Designer.
+
+              \nStream requirement: Open to students from Science, Commerce and Humanities.
+              Fine Arts and design-related subjects can be beneficial. ''')
+
+    elif s==2:
+        print('''\nRole of creativity: Designing innovative structures, planning functional spaces,
+              developing architectural concepts and combining aesthetics with practicality.
+
+              \nCareer opportunities: Architect, Interior Designer, Landscape Designer,
+              Urban Designer and Architectural Consultant.
+
+              \nStream requirement: PCM is generally required for BArch admission in India,
+              subject to the applicable eligibility criteria. Interior Design has more flexible stream requirements.''')
+
+    elif s==3:
+        print('''\nRole of creativity: Developing original ideas, creating engaging stories,
+              producing visual content and presenting information in interesting ways.
+
+              \nCareer opportunities: Content Creator, Filmmaker, Video Editor,
+              Photographer, Animator and Media Producer.
+
+              \nStream requirement: Open to students from Science, Commerce and Humanities.
+              Communication and artistic skills are particularly useful.''')
+
+    elif s==4:
+        print('''\nRole of creativity: Developing new product concepts, designing prototypes,
+              improving product functionality and finding innovative solutions to everyday problems.
+
+              \nCareer opportunities: Product Designer, Industrial Designer,
+              Automotive Designer, Furniture Designer and Design Researcher.
+
+              \nStream requirement: Open to students from different streams, depending on the
+              design programme. PCM can be beneficial for technical and engineering-based design.''')
+
+    elif s==5:
+        print('''\nRole of creativity: Expressing original thoughts, developing stories,
+              creating characters and communicating emotions through artistic performances.
+
+              \nCareer opportunities: Author, Scriptwriter, Screenwriter, Theatre Artist,
+              Creative Writer and Performing Artist.
+
+              \nStream requirement: Open to students from Science, Commerce and Humanities.
+              Literature, languages and performing arts can provide a useful foundation.''')
+
+    else:
+        print('Invalid option! Please select a number between 1 and 5.')
+    
+   elif p==5:
+
+    print("As your responses indicate that your aptitude and analytical skills are good. "
+          "So, I would like to suggest careers that utilise your logical reasoning, "
+          "problem-solving and critical thinking abilities, which are as follows:-")
+
+    print('''\t1. Data Science and Analytics: Analysing complex data, identifying patterns,
+          interpreting information and making data-driven decisions.''')
+
+    print('''\n\t2. Computer Science and Software Development: Applying logical reasoning,
+          computational thinking and problem-solving to develop software and technological solutions.''')
+
+    print('''\n\t3. Research and Scientific Investigation: Investigating complex questions,
+          conducting experiments, analysing evidence and developing new discoveries.''')
+
+    print('''\n\t4. Engineering and Technological Innovation: Applying mathematical and scientific
+          principles to design, develop and improve machines, structures and technologies.''')
+
+    print('''\n\t5. Law and Criminal Investigation: Examining evidence, analysing situations,
+          identifying inconsistencies and using logical reasoning to solve complex problems.''')
+
+    s=int(input('\nTo know further about a field select the particular option from 1 to 5 '))
+
+    if s==1:
+        print('''\nRole of aptitude: Analysing large datasets, identifying patterns,
+              interpreting numerical information and using statistical methods to solve problems.
+
+              \nCareer opportunities: Data Analyst, Data Scientist, Business Intelligence Analyst,
+              Data Engineer and Quantitative Analyst.
+
+              \nStream requirement: Open to students from different streams, depending on the
+              course and institution. Mathematics and statistics are particularly beneficial.''')
+
+    elif s==2:
+        print('''\nRole of aptitude: Applying logical reasoning, computational thinking
+              and problem-solving skills to develop algorithms, solve technical problems and create software.
+
+              \nCareer opportunities: Software Developer, Software Engineer,
+              Web Developer, App Developer and Systems Analyst.
+
+              \nStream requirement: Open to students from different streams, depending on
+              the course and institution. Mathematics is required for several technical and engineering programmes.''')
+
+    elif s==3:
+        print('''\nRole of aptitude: Investigating unanswered questions, analysing evidence,
+              identifying patterns and developing logical explanations through research and experimentation.
+
+              \nCareer opportunities: Scientific Researcher, Research Analyst,
+              Laboratory Researcher, Environmental Researcher and Research Scientist.
+
+              \nStream requirement: Depends on the research field and academic qualification.
+              Science is generally required for scientific research, while social science research
+              is open to students from different backgrounds.''')
+
+    elif s==4:
+        print('''\nRole of aptitude: Applying logical reasoning, mathematical calculations
+              and problem-solving abilities to design innovative solutions and improve existing technologies.
+
+              \nCareer opportunities: Mechanical Engineer, Civil Engineer,
+              Electrical Engineer, Robotics Engineer and Aerospace Engineer.
+
+              \nStream requirement: PCM is generally required for engineering degree
+              programmes in India, subject to applicable admission criteria.''')
+
+    elif s==5:
+        print('''\nRole of aptitude: Examining evidence, identifying contradictions,
+              analysing complex situations and developing logical arguments to solve problems.
+
+              \nCareer opportunities: Lawyer, Criminal Lawyer, Legal Consultant,
+              Criminal Investigator and Forensic Analyst.
+
+              \nStream requirement: Law is open to students from Science, Commerce and Humanities.
+              Forensic science generally requires a relevant science background, depending on the course.''')
+
+    else:
+        print('Invalid option! Please select a number between 1 and 5.')
+
+   else:
+       print("")
+
 else:
     print('Are U Dumb')
