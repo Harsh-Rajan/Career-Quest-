@@ -1008,9 +1008,9 @@ elif choice == '2':
                  and investment opportunities to evaluate financial performance, understand risks and support investment decisions.''')
            print('''\n\t5.Law and Legal Research : Studying laws, interpreting legal provisions, analysing disputes and evidence,
                  and helping individuals or organisations understand and resolve legal issues.''')
-           s=int(input('\nTo know further about a field select the particular option from 1 to 5 '))
+           s=int(input('\n\nTo know further about a field select the particular option from 1 to 5 '))
            if s==1:
-               print('''\nRole of logical reasoning: Identifying patterns, connecting information,
+               print('''\n\nRole of logical reasoning: Identifying patterns, connecting information,
                      testing assumptions and drawing meaningful conclusions from complex datasets. 
                      \nCareer opportunities: Data Analyst, Data Scientist, Business Intelligence Analyst, 
                      Data Engineer and Machine Learning Specialist.
@@ -1061,8 +1061,10 @@ elif choice == '2':
      social relationships, cultural patterns and psychological processes.
      ''')
 
+
      s = int(input(
          '\nTo know further about a field, select the particular option from 1 to 5: '))
+
 
      if s == 1:
          print('''
@@ -1207,7 +1209,9 @@ elif choice == '2':
           with people, interpreting information, participating in discussions
           and representing individuals or public interests.''')
 
+
     s = int(input('\nTo know further about a field select the particular option from 1 to 5 '))
+
 
     if s == 1:
         # Journalism details
@@ -1252,7 +1256,9 @@ elif choice == '2':
     print('''\n\t5. Creative Writing and Performing Arts: Expressing imagination through writing,
           storytelling, theatre, music, acting and other forms of artistic expression.''')
 
+
     s=int(input('\nTo know further about a field select the particular option from 1 to 5 '))
+
 
     if s==1:
         print('''\nRole of creativity: Developing original visual concepts, combining colours,
@@ -1328,7 +1334,9 @@ elif choice == '2':
     print('''\n\t5. Law and Criminal Investigation: Examining evidence, analysing situations,
           identifying inconsistencies and using logical reasoning to solve complex problems.''')
 
+
     s=int(input('\nTo know further about a field select the particular option from 1 to 5 '))
+
 
     if s==1:
         print('''\nRole of aptitude: Analysing large datasets, identifying patterns,
