@@ -51,7 +51,7 @@ if choice == '1':
               professionals invest in companies, help improve their 
               performance and aim to generate profits from those
               investments.''')
-        a=int(input('\nTo know further about a field select the particular option between 1-7'))
+        a=int(input('\nTo know further about a field select the particular option between 1-7  '))
         if a==1:
             print('''\nRequired Qualification: Graduation in Actuarial Science,
                   Mathematics, Statistics or Economics,
@@ -213,7 +213,7 @@ Important:         This is generally not an
                               'Investment Banker':[17,16,16],
                               'Private Equity Professional':[13,13,13]},
                              index=[2024,2025,2026])
-            colors=['r','b','orange','cyan','magenta','g','black']
+            colors=['r','b','orange','cyan','purple','g','black']
             df1.plot(color=colors,marker='o')
             plt.xticks([2024,2025,2026])
             plt.xlabel('Year')
