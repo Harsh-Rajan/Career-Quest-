@@ -175,16 +175,54 @@ Important:         This is generally not an
                     entry-level career immediately after graduation.
                     Many professionals first gain experience in
                     investment banking, consulting or financial analysis''')
-            n=input('''\n\nwould You like to see how
-many people migrate from different sectors 
-to this field ''')
+            
             print('''\nOnly experienced worker of other
  sector migrate here after gaining alot of experience
  in their repective field , competitive atmosphere 
  is absent but only few people are able to 
  actually pursue this''')
         else:
-            print('Kya dikkat hai man')
+            print('you should')
+        comm=pd.read_csv(r'D:\hi.csv')    
+        print(comm)
+        T=np.arange(7)
+        careers=['Actuary','C.A.','Financial Analyst'
+                 ,'Company Secretary','Forensic Accountant',
+                 'Investment Banker','Private Equity',]
+        values1=[85,88,82,80,75,78,70]
+        values2=[8,25,18,12,7,17,13]
+        plt.bar(T,values1,width=0.25,color='cyan')
+        plt.bar(T+0.25,values2,width=0.25,color='green')
+        plt.xlabel('Career Options')
+        plt.ylabel('People(in Thousands')
+        plt.xticks(T,careers,rotation=90)
+        plt.title('Employment')
+        plt.legend(['Students who took these fields','Students who are employed'],
+                   loc='upper right')
+        plt.show()
+        U=input('\n\nWould u like to see How much change has occured in students interests  ')
+        if U=='yes':
+            v=pd.read_csv(r'D:\commerce preference.csv')
+            print('\n\n   No. of Students who preferred these streams')
+            print(v)
+            df1=pd.DataFrame({'Actuary':[8,8,9],
+                              'Chartered Accountant':[25,24,23],
+                              'Financial Analyst':[18,19,20],
+                              'Company Secretary':[12,12,11],
+                              'Forensic Accountant':[7,8,8],
+                              'Investment Banker':[17,16,16],
+                              'Private Equity Professional':[13,13,13]},
+                             index=[2024,2025,2026])
+            colors=['r','b','orange','cyan','magenta','g','black']
+            df1.plot(color=colors,marker='o')
+            plt.xticks([2024,2025,2026])
+            plt.xlabel('Year')
+            plt.ylabel('No of Students(Thousands')
+            plt.title('Students preference')
+            plt.legend(loc='upper right')
+            plt.show()
+        else:
+            print('\nU should')
     elif stream == '1':
         print('Showing u options related to PCM\n')
         print('''\t1. Computer Engineer: Computer engineers
@@ -1184,6 +1222,7 @@ elif choice == '2':
          followed by postgraduate specialisation where required.
          ''')
    elif p == 3:
+
     print("As your responses indicate that your communication skills are good. "
           "So, I would like to suggest careers that utilise your ability to "
           "express ideas, interact with people, convey information and build "
@@ -1209,29 +1248,65 @@ elif choice == '2':
           with people, interpreting information, participating in discussions
           and representing individuals or public interests.''')
 
-
     s = int(input('\nTo know further about a field select the particular option from 1 to 5 '))
 
-
     if s == 1:
-        # Journalism details
-        print("Journalism and Mass Communication details")
+        print('''\nRole of communication: Gathering information, conducting interviews,
+              presenting news and conveying important information clearly and accurately.
+
+              \nCareer opportunities: News Reporter, News Anchor, Journalist,
+              Editor, Content Writer and News Correspondent.
+
+              \nStream requirement: Open to students from Science, Commerce and Humanities.
+              A degree in Journalism and Mass Communication is a common pathway.''')
 
     elif s == 2:
-        # Public Relations details
-        print("Public Relations and Corporate Communication details")
+        print('''\nRole of communication: Building relationships between organisations
+              and the public, managing public image and communicating organisational
+              information effectively.
+
+              \nCareer opportunities: Public Relations Officer, PR Specialist,
+              Corporate Communication Manager, Media Relations Officer
+              and Public Affairs Executive.
+
+              \nStream requirement: Open to students from Science, Commerce and Humanities.
+              Degrees in Public Relations, Mass Communication or related fields are useful.''')
 
     elif s == 3:
-        # Teaching details
-        print("Teaching and Education details")
+        print('''\nRole of communication: Explaining concepts, sharing knowledge,
+              interacting with students and making learning easier through
+              effective verbal and written communication.
+
+              \nCareer opportunities: School Teacher, Professor, Lecturer,
+              Educational Consultant and Academic Coordinator.
+
+              \nStream requirement: Depends on the subject and teaching level.
+              Relevant graduation and professional teaching qualifications
+              such as B.Ed. may be required.''')
 
     elif s == 4:
-        # Marketing details
-        print("Marketing and Sales details")
+        print('''\nRole of communication: Presenting products and services,
+              understanding customer needs, convincing potential customers
+              and developing strong business relationships.
+
+              \nCareer opportunities: Marketing Executive, Sales Manager,
+              Brand Manager, Business Development Executive and
+              Digital Marketing Specialist.
+
+              \nStream requirement: Open to students from Science, Commerce and Humanities.
+              Degrees in Marketing, Business Administration or related fields are useful.''')
 
     elif s == 5:
-        # Law details
-        print("Law and Civil Services details")
+        print('''\nRole of communication: Presenting arguments, interpreting laws,
+              participating in discussions, expressing opinions and communicating
+              effectively while serving individuals and society.
+
+              \nCareer opportunities: Lawyer, Advocate, Civil Servant,
+              Legal Advisor, Public Prosecutor and Legal Consultant.
+
+              \nStream requirement: Law is open to students from all three streams.
+              Students can pursue a 5-year integrated LLB after Class 12.
+              Civil services generally require a recognised bachelor's degree.''')
 
     else:
         print('Invalid option! Please select a number between 1 and 5.')
@@ -1391,6 +1466,7 @@ elif choice == '2':
 
     else:
         print('Invalid option! Please select a number between 1 and 5.')
+    
 
    else:
        print("")
