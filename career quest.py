@@ -8,12 +8,7 @@ print('\nBut we would like to know about you first')
 print('Please enter the following information correctly:-')
 name=input('\nEnter your full name ')
 age=int(input(' Pls enter your age '))
-stream=input('''Pls select the stream you have chosen :- 
-        1. PCM
-        2. PCB
-        3. Commerce
-        4. Humanities
-        ''')
+
 choice=input('''Would u want to discover potential career
 options acoording to Your 
         1. Stream 
@@ -22,6 +17,12 @@ options acoording to Your
         ''')
 if choice == '1':
     print('Okay')
+    stream=input('''Pls select the stream you have chosen :- 
+            1. PCM
+            2. PCB
+            3. Commerce
+            4. Humanities
+            ''')
     if stream == '3':
         print('Showing u options related to Commerce\n')
         print('''\t1. Actuary: An actuary uses mathematics, 
